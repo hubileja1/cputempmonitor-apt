@@ -1,0 +1,7 @@
+Origin: Hubi
+Label: CpuTempMonitor Repo
+Suite: stable
+Codename: stable
+Architectures: arm64
+Components: main
+Description: CPU Temperature Monitor APT Repository

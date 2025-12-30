@@ -1,0 +1,14 @@
+Package: cputempmonitor
+Version: 1.0
+Architecture: arm64
+Maintainer: Hubi <hubi@local>
+Depends: python3, python3-tk, lm-sensors
+Filename: ./CpuTempMonitorPkg.deb
+Size: 12368260
+MD5sum: f4a0a4a1b5a3d1312bd874f3d5b0848e
+SHA1: 4e55e3ff4ae0de2bb5517bbfdb62482da0427f2f
+SHA256: 9c8ab44a9ab2f6cbb045210a7275fb5482d61e117a4153a4ad30471091cf1162
+Section: utils
+Priority: optional
+Description: CPU Temperature Monitor with GUI for Raspberry Pi - By Hubil
+
